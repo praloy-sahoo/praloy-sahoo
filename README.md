@@ -16,7 +16,7 @@ Building scalable backend systems, real-time applications, and solving Data Stru
 - 💻 Passionate about Backend Development and System Design
 - 🌱 Currently learning **System Design, PostgreSQL, Docker, and Scalable Backend Architecture**
 - 🔥 Building **Full Stack Projects using Next.js, Node.js, Express, PostgreSQL & MongoDB**
-- ⚡ Love solving **Data Structures & Algorithms** problems on LeetCode and Codeforces
+- ⚡ Love solving **Data Structures & Algorithms** problems on LeetCode 
 - ♟️ FIDE Rated Chess Player
 
 ---
